@@ -1,1 +1,0 @@
-Em breve nossa plataforma.
