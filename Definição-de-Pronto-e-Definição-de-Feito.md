@@ -11,7 +11,7 @@
 - Funcionalidades devem ter sido testadas;
 - Testes unitários devem ter sido criados;
 - Funcionalidades devem ter atendido a todos os critérios de aceite;
-- Todas as funcionalidades devem ter sido testadas no Chrome, IE e Firefox;
+- Todas as funcionalidades devem ter sido testadas no Chrome e Firefox;
 - Ser 100% responsível;
 - Atender a critérios mínimos de acessibilidade (a definir);
 - O código deve ter sido revisado por outro desenvolvedor.
